@@ -17,10 +17,6 @@
 
 - Interested in architecturing and designing highly scalable, distributed and fault-tolerant systems
 
-- I build with LLMs and AI agents every day
-
-- Deeply interested in trading and markets
-
 - Building open source: [Sandchart](https://github.com/kennnyz/sandchart), [okx-golang](https://github.com/kennnyz/okx-golang)
 
 
