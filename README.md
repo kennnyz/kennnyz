@@ -17,6 +17,3 @@
 
 - Interested in architecturing and designing highly scalable, distributed and fault-tolerant systems
 
-- Building open source: [Sandchart](https://github.com/kennnyz/sandchart), [okx-golang](https://github.com/kennnyz/okx-golang)
-
-
